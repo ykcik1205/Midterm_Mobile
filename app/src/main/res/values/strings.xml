@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">K234111435</string>
+    <string name="str_welcome">Welcome back Vicky</string>
+    <string name="str_say_hello">Hello Ngoc Khuyen</string>
+    <string name="atr_clickme_say_hello">Say Hello</string>
+    <string name="str_login_system" translatable="false">Login System</string>
+    <string name="str_user_name" translatable="false">Username</string>
+    <string name="str_hint_username" translatable="false">Enter your username</string>
+    <string name="str_password" translatable="false">Password</string>
+    <string name="str_hint_password" translatable="false">Enter your password</string>
+    <string name="str_login" translatable="false">Login</string>
+    <string name="str_exit" translatable="false">Exit</string>
+    <string name="str_login_success" translatable="false">Login successfully!!!</string>
+    <string name="str_login_failed" translatable="false">Login failed!!!</string>
+    <string name="str_save_login_info" translatable="false">Save login information</string>
+    <string name="str_login_role" translatable="false">Login Role</string>
+    <string name="str_role_admin" translatable="false">Administrator</string>
+    <string name="str_role_employee" translatable="false">Employee</string>
+    <string name="str_select_role" translatable="false">Please select the login role</string>
+    <string name="str_confirm_exit_title" translatable="false">Confirm Exit</string>
+    <string name="str_confirm_exit" translatable="false">Do you want to exit?</string>
+    <string name="str_yes" translatable="false">Yes</string>
+    <string name="str_no" translatable="false">No</string>
+    <string name="str_about_me">About me</string>
+    <string name="label_student_id">Student ID:</string>
+    <string name="label_email">Email:</string>
+    <string name="label_class_name">Class Name:</string>
+    <string name="val_student_id">K234111435</string>
+    <string name="val_student_name">Phan Thị Ngọc Khuyến</string>
+    <string name="val_email">khuyenptn234112e@st.uel.edu.vn</string>
+    <string name="str_back_to_main">Back to Main</string>
+    <string name="desc_avatar">Student Avatar</string>
+    <string name="str_k234112e">K234112E</string>
+</resources>
